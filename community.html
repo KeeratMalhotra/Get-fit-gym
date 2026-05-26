@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community | Getfit Gym</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">GETFIT<span class="neon-text">GYM</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="equipment.html">Equipment</a></li>
+            <li><a href="community.html" class="neon-text">Community</a></li>
+            <li><a href="team.html">Our Team</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header fade-up visible">
+        <h1 class="glitch-text" data-text="OUR COMMUNITY">OUR COMMUNITY</h1>
+        <p class="subtitle">Fitness is for everyone. Scroll down to experience the Getfit energy.</p>
+    </header>
+
+    <!-- Scroll Video Section -->
+    <div class="scroll-container" id="scroll-container">
+        <div class="sticky-video-container">
+            <canvas id="burst-canvas"></canvas>
+            <div class="loading-overlay" id="loading-overlay">Loading Experience...</div>
+        </div>
+        
+        <div class="scroll-text-overlay">
+            <div class="scroll-step fade-up">
+                <i class="fas fa-shield-alt" style="font-size: 3rem; color: var(--neon-cyan); margin-bottom: 1rem;"></i>
+                <h3 class="neon-text">Women's Safety & Comfort</h3>
+                <p>At Getfit Gym, we prioritize a respectful and secure atmosphere where female members can train with confidence and peace of mind without any judgment or discomfort.</p>
+            </div>
+            
+            <div class="scroll-step fade-up">
+                <i class="fas fa-heart" style="font-size: 3rem; color: var(--neon-pink); margin-bottom: 1rem;"></i>
+                <h3 style="color: var(--neon-pink);">Fitness At Any Age</h3>
+                <p>It's never too late to start! We actively encourage and support older adults to join our gym, offering guidance to safely improve mobility, strength, and overall health.</p>
+            </div>
+            
+            <div class="scroll-step fade-up">
+                <i class="fas fa-users" style="font-size: 3rem; color: var(--text-main); margin-bottom: 1rem;"></i>
+                <h3>A True Community</h3>
+                <p>Train hard, support each other, and build your legacy together in the most vibrant gym in Chander Vihar.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Getfit Gym. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

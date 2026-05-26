@@ -102,7 +102,7 @@ h1, h2, h3, h4, .logo {
     align-items: center;
     justify-content: center;
     position: relative;
-    background: url('../../brain/c8470347-7b4b-4b0c-8d53-2ee6da267dbe/hero_bg_1779791208836.png') center/cover no-repeat;
+    background: url('/images/hero-bg.png') center/cover no-repeat;
     text-align: center;
     padding: 0 20px;
 }
